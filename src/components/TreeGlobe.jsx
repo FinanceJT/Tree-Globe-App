@@ -10,8 +10,8 @@ const TreeGlobe = ({ trees, onTreeClick }) => {
     // Initialize the globe
     const globe = Globe()
       (globeEl.current)
-      .globeImageUrl('//unpkg.com/three-globe/example/img/earth-blue-marble.jpg')
-      .bumpImageUrl('//unpkg.com/three-globe/example/img/earth-topology.png')
+      .globeImageUrl('/earth-blue-marble.jpg')
+      .bumpImageUrl('/earth-topology.png')
       .backgroundColor('rgba(0,0,0,0)')
       .pointOfView({ altitude: 2.5 })
       .showAtmosphere(true)
