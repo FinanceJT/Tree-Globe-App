@@ -2,6 +2,10 @@
 
 An interactive 3D globe application that displays native tree species by region. Built with React and Globe.gl.
 
+**🌐 [View Live Demo](#)** _(Deploy to see your live URL here!)_
+
+[![Deploy with Vercel](https://vercel.com/button)](https://vercel.com/new/clone?repository-url=https://github.com/FinanceJT/Tree-Globe-App)
+
 ## Features
 
 - **Interactive 3D Globe**: Rotate, zoom, and explore a beautiful 3D representation of Earth
@@ -25,7 +29,9 @@ An interactive 3D globe application that displays native tree species by region.
 - **Three.js**: 3D graphics library
 - **Vite**: Fast build tool and development server
 
-## Installation
+## Quick Start
+
+### Local Development
 
 ```bash
 # Install dependencies
@@ -33,13 +39,63 @@ npm install
 
 # Start development server
 npm run dev
+```
 
+Visit `http://localhost:3000` to see the app.
+
+### Production Build
+
+```bash
 # Build for production
 npm run build
 
-# Preview production build
+# Preview production build locally
 npm run preview
 ```
+
+## Deployment
+
+### Deploy to Vercel (Recommended)
+
+**Option 1: Via Vercel Dashboard**
+1. Push your code to GitHub
+2. Visit [vercel.com](https://vercel.com) and sign in
+3. Click "Add New Project"
+4. Import your GitHub repository
+5. Click "Deploy" (Vercel auto-detects Vite configuration)
+6. Your site will be live in ~60 seconds!
+
+**Option 2: Via Vercel CLI**
+```bash
+# Install Vercel CLI
+npm install -g vercel
+
+# Login to Vercel
+vercel login
+
+# Deploy to production
+vercel --prod
+```
+
+### Deploy to Netlify
+
+```bash
+# Install Netlify CLI
+npm install -g netlify-cli
+
+# Login to Netlify
+netlify login
+
+# Deploy
+netlify deploy --prod
+```
+
+### Build Configuration
+
+The project includes optimized production settings:
+- **Code splitting**: Globe.gl, Three.js, and React are split into separate chunks
+- **Local assets**: Globe textures are bundled locally for offline reliability
+- **Optimized build**: ~2MB total size (gzipped: ~600KB)
 
 ## Usage
 
