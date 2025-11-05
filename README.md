@@ -1,0 +1,98 @@
+# Tree Globe - Interactive 3D Tree Species Explorer
+
+An interactive 3D globe application that displays native tree species by region. Built with React and Globe.gl.
+
+## Features
+
+- **Interactive 3D Globe**: Rotate, zoom, and explore a beautiful 3D representation of Earth
+- **60 Tree Species**: Comprehensive data covering 10 species from each major continent
+- **Detailed Information**: Click any marker to view:
+  - Common name
+  - Scientific name
+  - Continent/Region
+  - Detailed description
+  - Habitat information
+- **Search Functionality**: Search by tree name or scientific name
+- **Filter by Continent**: Filter trees by continent (North America, South America, Europe, Africa, Asia, Australia)
+- **Responsive Design**: Works seamlessly on desktop and mobile devices
+- **Visual Effects**: Animated rings around markers for better visibility
+- **Auto-rotation**: Globe automatically rotates for continuous exploration
+
+## Technologies Used
+
+- **React**: UI framework
+- **Globe.gl**: WebGL-powered globe visualization
+- **Three.js**: 3D graphics library
+- **Vite**: Fast build tool and development server
+
+## Installation
+
+```bash
+# Install dependencies
+npm install
+
+# Start development server
+npm run dev
+
+# Build for production
+npm run build
+
+# Preview production build
+npm run preview
+```
+
+## Usage
+
+1. **Explore**: Click and drag to rotate the globe
+2. **Zoom**: Scroll to zoom in and out
+3. **Select**: Click on any green marker to view tree information
+4. **Search**: Use the search bar to find specific trees
+5. **Filter**: Select a continent from the dropdown to filter species
+6. **Clear**: Click "Clear Filters" to reset search and filters
+
+## Tree Species Included
+
+The application includes 10 native tree species from each of the following continents:
+
+- **North America**: Douglas Fir, Sugar Maple, American Elm, Redwood, White Oak, Ponderosa Pine, Bald Cypress, Yellow Birch, Black Walnut, Paper Birch
+- **South America**: Brazil Nut Tree, Pau Brasil, Jacaranda, Monkey Puzzle Tree, Ceibo, Alerce, Quebracho Colorado, Wax Palm, Kapok Tree, Pink Trumpet Tree
+- **Europe**: English Oak, Silver Birch, Scots Pine, European Beech, Cork Oak, Norway Spruce, Sweet Chestnut, European Larch, Common Ash, Olive Tree
+- **Africa**: Baobab, Acacia, African Mahogany, Marula, Fever Tree, Mopane, African Blackwood, Sausage Tree, Quiver Tree, Tamboti
+- **Asia**: Cherry Blossom, Teak, Banyan Tree, Bamboo, Sal Tree, Deodar Cedar, Neem, Chinese Elm, Sandalwood, Ginkgo
+- **Australia/Oceania**: Eucalyptus, Kauri, Wattle, Bottle Tree, Huon Pine, Pohutukawa, Jarrah, Silver Fern, Rimu, Blackwood
+
+## Project Structure
+
+```
+Tree-Globe-App/
+├── src/
+│   ├── components/
+│   │   ├── TreeGlobe.jsx       # Main globe component
+│   │   ├── TreeGlobe.css
+│   │   ├── TreeInfo.jsx        # Tree information panel
+│   │   ├── TreeInfo.css
+│   │   ├── SearchFilter.jsx    # Search and filter controls
+│   │   └── SearchFilter.css
+│   ├── data/
+│   │   └── treeData.js         # Tree species data
+│   ├── App.jsx                 # Main application component
+│   ├── App.css
+│   └── main.jsx                # Application entry point
+├── index.html
+├── vite.config.js
+└── package.json
+```
+
+## Future Enhancements
+
+- Add more tree species
+- Include photos of each tree
+- Add seasonal variations
+- Include conservation status
+- Add educational quizzes
+- Multi-language support
+- Climate zone visualization
+
+## License
+
+ISC
